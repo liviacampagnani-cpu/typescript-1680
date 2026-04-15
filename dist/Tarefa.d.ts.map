@@ -1,0 +1,1 @@
+{"version":3,"file":"Tarefa.d.ts","sourceRoot":"","sources":["../src/Tarefa.ts"],"names":[],"mappings":"AAAA,qBAAa,MAAM;IACf,OAAO,CAAC,UAAU,CAAS;IACpB,SAAS,EAAE,OAAO,CAAC;IAC1B,SAAgB,EAAE,EAAE,MAAM,CAAC;gBAEf,EAAE,EAAE,MAAM,EAAE,SAAS,EAAE,MAAM;IAMzC,IAAW,SAAS,IAAI,MAAM,CAE7B;IAEM,mBAAmB,IAAI,IAAI;CAGrC"}
