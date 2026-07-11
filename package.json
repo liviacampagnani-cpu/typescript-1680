@@ -2,8 +2,11 @@
   "name": "typescript-1680",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "remotion": "remotion studio src/remotion/index.ts",
+    "remotion:render": "remotion render src/remotion/index.ts MyComposition out/video.mp4"
   },
   "keywords": [],
   "author": "",
@@ -11,7 +14,15 @@
   "description": "",
   "devDependencies": {
     "@types/node": "^25.5.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.488",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "remotion": "^4.0.488"
   }
 }
